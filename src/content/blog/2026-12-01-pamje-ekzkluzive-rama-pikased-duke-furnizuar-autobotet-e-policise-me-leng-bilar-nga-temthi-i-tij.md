@@ -1,5 +1,5 @@
 ---
-title: "PAMJE EKZKLUZIVE: Rama pikased duke furnizuar autobotet e policisë me
+title: "PAMJE EKZKLUZIVE: Rama pikaset duke furnizuar autobotet e policisë me
   lëng bilar nga tëmthi i tij"
 pubDate: 2026-12-01 08:37
 heroImage: ../../assets/images/rama-te-mthi-autobot-furnizim.jpg
