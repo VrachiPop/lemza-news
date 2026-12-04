@@ -3,14 +3,14 @@ title: Trupi i Warren Buffet do të ruhet i ngrirë në një parafabrikat në Th
   me orientim nga veriu
 pubDate: 2026-12-04 08:30
 heroImage: ../../assets/images/warren-buffet-thuman-cryogenics.jpeg
-description: TIRANË – Pas publikimit të raportit të Eurostat që e renditi
+description: THUMANË – Pas publikimit të raportit të Eurostat që e renditi
   Shqipërinë të parën në Evropë për pamundësinë e ngrohjes së banesave,
   miliarderi amerikan...
 tags:
   - teknologji
   - bota
 ---
-**TIRANË** – Pas publikimit të raportit të Eurostat që e renditi Shqipërinë të parën në Evropë për pamundësinë e ngrohjes së banesave, miliarderi amerikan Warren Buffett mësohet se para ndarjes nga jeta ka firmosur një kontratë afatgjatë me një pronar apartamenti në Thumanë. 
+**THUMANË** – Pas publikimit të raportit të Eurostat që e renditi Shqipërinë të parën në Evropë për pamundësinë e ngrohjes së banesave, miliarderi amerikan Warren Buffett mësohet se para ndarjes nga jeta ka firmosur një kontratë afatgjatë me një pronar apartamenti në Thumanë. 
 
 Sipas marrëveshjes, trupi i investitorit legjendar do të ruhet në kushte kriogjenike në dhomën e gjumit të një apartamenti 2+1, kati i katërt, në një pallat parafabrikat pa ashensor dhe me orientim nga veriu.
 
