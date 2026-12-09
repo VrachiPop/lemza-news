@@ -17,4 +17,4 @@ Në njoftimin zyrtar, Drejtoria e Policisë thekson se, përveç humbjes së rë
 
 *"Kjo që ndodhi mbrëmë nuk është protestë paqësore, është një sulm i mirëfilltë ndaj sistemit imunitar të shtetit,"* thuhet në deklaratën e Policisë së Shtetit. *"Efektivët tanë u dërguan në detyrë me analiza gjaku perfekte, ndërsa u kthyen në komisariat me 400 mijë leukocite."*
 
-Sipas Policisë, gjendja e rruazave të bardha të mbetura paraqitet e qëndrueshme, por efektivët do të kenë nevojë për të paktën 48 orë pushim, lëng portokalli dhe suplemente me vitaminë C për të rikuperuar dëmin e shkaktuar nga dhuna dhe acari.
+Sipas Policisë, gjendja e rruazave të bardha të mbetura paraqitet e qëndrueshme, por efektivët do të kenë nevojë për të paktën 48 orë pushim, lëng portokalli dhe suplemente me vitaminë C për të rikuperuar dëmin e shkaktuar nga protesta në acar.
