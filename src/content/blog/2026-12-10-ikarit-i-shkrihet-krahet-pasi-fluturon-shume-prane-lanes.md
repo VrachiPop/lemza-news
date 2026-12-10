@@ -1,6 +1,6 @@
 ---
-title: Ikarit i shkrihet krahët pasi fluturon shumë pranë Lanës
-pubDate: 2026-12-10 09:36
+title: Ikarit i shkrijnë krahët pasi fluturon shumë pranë Lanës
+pubDate: 2026-12-10 09:38
 heroImage: ../../assets/images/ikari-fluturon-prane-lane-s.jpeg
 description: TIRANË – Një ngjarje e rëndë është shënuar mëngjesin e sotëm në
   kryeqytet, ku figura mitologjike greke, Ikari, është parë të bjerë në zonën...
