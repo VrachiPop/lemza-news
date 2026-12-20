@@ -1,6 +1,6 @@
 ---
 title: Kombi i rraskapitur i nënshtrohet një tjetër edicioni të Big Brother VIP
-pubDate: 2026-12-20 20:45
+pubDate: 2026-12-20 21:12
 heroImage: ../../assets/images/kombi-rraskapitur-bbv.jpeg
 description: TIRANË – Me fytyra të zbehta dhe qeska poshtë syve, qindra mijëra
   shqiptarë janë dorëzuar të rraskapitur përpara nisjes së edicionit...
@@ -16,4 +16,4 @@ Sipas burimeve në terren, gjatë javës së fundit 94% e popullsisë është be
 
 *"Kjo është torturë, ndihemi fare të pafuqishëm,"* rrëfeu një shikuese e rregullt e spektaklit në 5 vitet e fundit. *"Jo se na pëlqen, po ça të bësh, s’ka gjë tjetër televizori. E hapim sa të shohim deri ku ka rënë niveli i kësaj shoqërie."*
 
-Sipas psikologëve, konsumimi i spektaklit është shndërruar në një kombinim të rrallë mes neverisë morale dhe përkushtimit të hekurt, duke çuar në sfilitjen e kombit.
+Sipas psikologëve, konsumimi i spektaklit është shndërruar në një kombinim të rrallë mes neverisë morale dhe përkushtimit të hekurt, duke çuar në një sfilitje të mbarë kombit.
