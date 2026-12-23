@@ -9,7 +9,7 @@ tags:
 ---
 **TIRANË** — Sipas të dhënave të fundit nga Qendra Kombëtare e Librit dhe Leximit, kriza e librit në Shqipëri ka kapur shifra alarmante. Vetëm 20% e shqiptarëve përdorin libra si tako. 
 
-Studimi, i cili kryhet çdo vit për të matur "ndërveprimin fizik me letërsinë", zbuloi se tradita e vjetër shqiptare e përdorimit të kryeveprave letrare për të balancuar orenditë shtëpiake, po zhduket me ritme të frikshme.
+Anketa, e cili kryhet çdo vit për të matur "ndërveprimin fizik me letërsinë", zbuloi se tradita e vjetër shqiptare e përdorimit të kryeveprave letrare për të balancuar orenditë shtëpiake po zhduket me ritme të frikshme.
 
 Kjo rënie e interesit për ta përdorur librin si "tako" ka goditur rëndë sidomos shkrimtarët shqiptarë. 
 
