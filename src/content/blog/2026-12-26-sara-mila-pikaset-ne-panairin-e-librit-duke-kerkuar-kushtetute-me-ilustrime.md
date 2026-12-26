@@ -1,6 +1,7 @@
 ---
 title: Sara Mila pikaset në panairin e librit duke kërkuar Kushtetutë me ilustrime
 pubDate: 2026-12-26 09:27
+heroImage: ../../assets/images/sara-mila-panairi.jpeg
 description: TIRANË – Gjatë ditës së tretë të panairit të librit, deputetja Sara
   Mila është pikasur duke pyetur në çdo stendë nëse ekziston një version me
   ilustrime...
